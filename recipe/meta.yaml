@@ -1,5 +1,5 @@
 {% set name = "jupytext" %}
-{% set version = "1.19.7" %}
+{% set version = "1.19.8" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5d440c437d7784edee1b2ff3a652420164c30f110cd8441189dfc2df766fde68
+  sha256: ba399ad73f3e25800852c58c70abebf97f1ff3d737a7a967e52724ca2fc73716
 
 build:
   number: 0
